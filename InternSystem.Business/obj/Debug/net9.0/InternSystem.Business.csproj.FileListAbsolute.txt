@@ -1,0 +1,17 @@
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\bin\Debug\net9.0\InternSystem.Business.deps.json
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\bin\Debug\net9.0\InternSystem.Business.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\bin\Debug\net9.0\InternSystem.Business.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\bin\Debug\net9.0\InternSystem.Core.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\bin\Debug\net9.0\InternSystem.DataAccess.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\bin\Debug\net9.0\InternSystem.Core.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\bin\Debug\net9.0\InternSystem.DataAccess.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSystem.Business.csproj.AssemblyReference.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSystem.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSystem.Business.AssemblyInfoInputs.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSystem.Business.AssemblyInfo.cs
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSystem.Business.csproj.CoreCompileInputs.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSy.8E4C3222.Up2Date
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSystem.Business.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\refint\InternSystem.Business.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\InternSystem.Business.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Business\obj\Debug\net9.0\ref\InternSystem.Business.dll

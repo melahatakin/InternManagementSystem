@@ -1,0 +1,11 @@
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\bin\Debug\net9.0\InternSystem.Core.deps.json
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\bin\Debug\net9.0\InternSystem.Core.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\bin\Debug\net9.0\InternSystem.Core.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\InternSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\InternSystem.Core.AssemblyInfoInputs.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\InternSystem.Core.AssemblyInfo.cs
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\InternSystem.Core.csproj.CoreCompileInputs.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\InternSystem.Core.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\refint\InternSystem.Core.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\InternSystem.Core.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.Core\obj\Debug\net9.0\ref\InternSystem.Core.dll

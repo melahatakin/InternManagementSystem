@@ -1,0 +1,17 @@
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\bin\Debug\net9.0\InternSystem.DataAccess.deps.json
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\bin\Debug\net9.0\InternSystem.DataAccess.runtimeconfig.json
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\bin\Debug\net9.0\InternSystem.DataAccess.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\bin\Debug\net9.0\InternSystem.DataAccess.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\bin\Debug\net9.0\InternSystem.Core.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\bin\Debug\net9.0\InternSystem.Core.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.csproj.AssemblyReference.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.AssemblyInfoInputs.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.AssemblyInfo.cs
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSy.27D67F6A.Up2Date
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\refint\InternSystem.DataAccess.dll
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.pdb
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\InternSystem.DataAccess.genruntimeconfig.cache
+C:\Users\melo\Desktop\InternManagementSystemMedas\InternSystem.DataAccess\obj\Debug\net9.0\ref\InternSystem.DataAccess.dll

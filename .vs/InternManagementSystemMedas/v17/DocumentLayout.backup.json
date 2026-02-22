@@ -1,0 +1,453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1771673-14FF-48C6-B4E9-9D2F500DEE26}|InternSystem.API\\InternSystem.API.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1771673-14FF-48C6-B4E9-9D2F500DEE26}|InternSystem.API\\InternSystem.API.csproj|solutionrelative:internsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FAC0FC3-DD8B-4992-B0BC-416E50FF6718}|InternSystem.DataAccess\\InternSystem.DataAccess.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.dataaccess\\unitofworks\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FAC0FC3-DD8B-4992-B0BC-416E50FF6718}|InternSystem.DataAccess\\InternSystem.DataAccess.csproj|solutionrelative:internsystem.dataaccess\\unitofworks\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FAC0FC3-DD8B-4992-B0BC-416E50FF6718}|InternSystem.DataAccess\\InternSystem.DataAccess.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.dataaccess\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FAC0FC3-DD8B-4992-B0BC-416E50FF6718}|InternSystem.DataAccess\\InternSystem.DataAccess.csproj|solutionrelative:internsystem.dataaccess\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FAC0FC3-DD8B-4992-B0BC-416E50FF6718}|InternSystem.DataAccess\\InternSystem.DataAccess.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.dataaccess\\context\\interndbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FAC0FC3-DD8B-4992-B0BC-416E50FF6718}|InternSystem.DataAccess\\InternSystem.DataAccess.csproj|solutionrelative:internsystem.dataaccess\\context\\interndbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\interfaces\\itimesheetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\interfaces\\itimesheetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\interfaces\\iinternservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\interfaces\\iinternservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\entities\\timesheetday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\entities\\timesheetday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\entities\\timesheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\entities\\timesheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\entities\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\entities\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\entities\\intern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\entities\\intern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\dtos\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\dtos\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\dtos\\timesheetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\dtos\\timesheetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\dtos\\leaverequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\dtos\\leaverequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.core\\dtos\\interndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA91DE2C-1EA9-46C5-BC6F-15BAF91FEB71}|InternSystem.Core\\InternSystem.Core.csproj|solutionrelative:internsystem.core\\dtos\\interndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.business\\services\\timesheetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|solutionrelative:internsystem.business\\services\\timesheetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.business\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|solutionrelative:internsystem.business\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.business\\services\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|solutionrelative:internsystem.business\\services\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.business\\services\\internservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|solutionrelative:internsystem.business\\services\\internservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|c:\\users\\melo\\desktop\\internmanagementsystemmedas\\internsystem.business\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F878E1C7-EE9B-4A5F-B3C6-D3B644CB84B9}|InternSystem.Business\\InternSystem.Business.csproj|solutionrelative:internsystem.business\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "InternSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.API\\appsettings.json",
+              "RelativeToolTip": "InternSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T10:43:01.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.DataAccess\\UnitOfWorks\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "InternSystem.DataAccess\\UnitOfWorks\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.DataAccess\\UnitOfWorks\\UnitOfWork.cs",
+              "RelativeToolTip": "InternSystem.DataAccess\\UnitOfWorks\\UnitOfWork.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:46.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.DataAccess\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "InternSystem.DataAccess\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.DataAccess\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "InternSystem.DataAccess\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:38.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InternDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.DataAccess\\Context\\InternDbContext.cs",
+              "RelativeDocumentMoniker": "InternSystem.DataAccess\\Context\\InternDbContext.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.DataAccess\\Context\\InternDbContext.cs",
+              "RelativeToolTip": "InternSystem.DataAccess\\Context\\InternDbContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:30.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "InternSystem.Core\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:20.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITimesheetService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\ITimesheetService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Interfaces\\ITimesheetService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\ITimesheetService.cs",
+              "RelativeToolTip": "InternSystem.Core\\Interfaces\\ITimesheetService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:18.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IReportService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Interfaces\\IReportService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IReportService.cs",
+              "RelativeToolTip": "InternSystem.Core\\Interfaces\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:14.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ILeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\ILeaveService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Interfaces\\ILeaveService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\ILeaveService.cs",
+              "RelativeToolTip": "InternSystem.Core\\Interfaces\\ILeaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:11.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IInternService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IInternService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Interfaces\\IInternService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IInternService.cs",
+              "RelativeToolTip": "InternSystem.Core\\Interfaces\\IInternService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:09.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "InternSystem.Core\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:07.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "InternSystem.Core\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:06.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\User.cs",
+              "RelativeToolTip": "InternSystem.Core\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:02.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TimesheetDay.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\TimesheetDay.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Entities\\TimesheetDay.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\TimesheetDay.cs",
+              "RelativeToolTip": "InternSystem.Core\\Entities\\TimesheetDay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:41:00.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Timesheet.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\Timesheet.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Entities\\Timesheet.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\Timesheet.cs",
+              "RelativeToolTip": "InternSystem.Core\\Entities\\Timesheet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:40:58.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Entities\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\LeaveRequest.cs",
+              "RelativeToolTip": "InternSystem.Core\\Entities\\LeaveRequest.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:40:35.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Intern.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\Intern.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Entities\\Intern.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\Intern.cs",
+              "RelativeToolTip": "InternSystem.Core\\Entities\\Intern.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:40:28.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "InternSystem.Core\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:40:09.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\UserRegisterDto.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\DTOs\\UserRegisterDto.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\UserRegisterDto.cs",
+              "RelativeToolTip": "InternSystem.Core\\DTOs\\UserRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:40:05.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\DTOs\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\UserLoginDto.cs",
+              "RelativeToolTip": "InternSystem.Core\\DTOs\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:40:01.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TimesheetDto.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\TimesheetDto.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\DTOs\\TimesheetDto.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\TimesheetDto.cs",
+              "RelativeToolTip": "InternSystem.Core\\DTOs\\TimesheetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:39:54.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LeaveRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\LeaveRequestDto.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\DTOs\\LeaveRequestDto.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\LeaveRequestDto.cs",
+              "RelativeToolTip": "InternSystem.Core\\DTOs\\LeaveRequestDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:39:32.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InternDto.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\InternDto.cs",
+              "RelativeDocumentMoniker": "InternSystem.Core\\DTOs\\InternDto.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Core\\DTOs\\InternDto.cs",
+              "RelativeToolTip": "InternSystem.Core\\DTOs\\InternDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:39:28.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TimesheetService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\TimesheetService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Business\\Services\\TimesheetService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\TimesheetService.cs",
+              "RelativeToolTip": "InternSystem.Business\\Services\\TimesheetService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAEQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:38:40.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Business\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\ReportService.cs",
+              "RelativeToolTip": "InternSystem.Business\\Services\\ReportService.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:38:25.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\LeaveService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Business\\Services\\LeaveService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\LeaveService.cs",
+              "RelativeToolTip": "InternSystem.Business\\Services\\LeaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:36:51.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InternService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\InternService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Business\\Services\\InternService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\InternService.cs",
+              "RelativeToolTip": "InternSystem.Business\\Services\\InternService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:35:36.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "InternSystem.Business\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\melo\\Desktop\\InternManagementSystemMedas\\InternSystem.Business\\Services\\AuthService.cs",
+              "RelativeToolTip": "InternSystem.Business\\Services\\AuthService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T23:35:30.578Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
